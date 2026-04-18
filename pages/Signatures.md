@@ -1,0 +1,2 @@
+- A [Lamport signature](https://en.wikipedia.org/wiki/Lamport_signature) is one type of signature.
+- I think [Winternitz chains](https://en.wikipedia.org/wiki/Hash_chain#Winternitz_chains) can also give you a signature.

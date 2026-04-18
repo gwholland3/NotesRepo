@@ -1,0 +1,13 @@
+- See [Wikipedia](https://en.wikipedia.org/wiki/Virtualization).
+- # Paravirtualization
+	- [Paravirtualization](https://en.wikipedia.org/wiki/Virtualization#Paravirtualization) is a form of virtualization that is less strict.
+	- Rather than fully emulate the virtualized hardware, the hypervisor sets up an interface that the guest can use to interact with said hardware with better performance.
+	- In such cases, the guest is cooperating with the hypervisor, knowing full well that it is running on virtualized hardware, for the sake of performance.
+	- For example, rather than having to fully emulate a disk controller so that the guest can interact with storage like it normally would (which would involve trapping on every read/write the guest driver does), the hypervisor could set up a simple interface for interacting with the disk. Now, as long as the guest driver supports this interface, the hypervisor can allow the guest to interact directly with underlying storage.
+	- ## VirtIO
+		- [VirtIO](https://www.oasis-open.org/tc-virtio/) is an example standard for paravirtualized IO.
+		- It is specified by [OASIS](https://en.wikipedia.org/wiki/OASIS_Open).
+			- You can see a list of their standards [here](https://www.oasis-open.org/standards/).
+			- For example, the specification for VirtIO version 1.2 is [here](https://docs.oasis-open.org/virtio/virtio/v1.2/cs01/virtio-v1.2-cs01.html).
+		- ### Design
+			- VirtIO defines several IO device types, such as block devices (`virtio-blk`) and network devices (`virtio-net`).

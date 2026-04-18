@@ -1,0 +1,22 @@
+- DHCP ([Dynamic Host Configuration Protocol](https://en.wikipedia.org/wiki/Dynamic_Host_Configuration_Protocol)) is a protocol for automatically configuring devices on an IP network.
+- For example, it can automatically assign IP addresses and hostnames to end devices.
+	- IP address assignment is the most common use of DHCP.
+	- However, the full list of configuration that DHCP supports can be found [here](https://www.iana.org/assignments/bootp-dhcp-parameters).
+- # Architecture
+	- DHCP uses a client-server model:
+		- End devices that need configuring act as clients.
+		- They expect to be able to communicate with a DHCP server, which is in charge of managing the configuration.
+	- Flow:
+		- A client device joins a network.
+		- It sends out a DHCP broadcast query requesting the configuration information it needs.
+		- The DHCP server receives the query and responds to the client with its assigned configuration.
+			- DHCP configuration typically has an expiration.
+		- Periodically (before current assignment expires), the client will talk to the DHCP server to renew its configuration.
+			- Usually it retains the same configuration it was initially assigned, but the DHCP server may assign it different configuration depending on policy.
+	- Nuances:
+		- The protocol allows for multiple DHCP servers on a single network, e.g. for fault tolerance or load balancing.
+	- ## Relays
+		- The DHCP protocol allows for DHCP relays, for situations where a DHCP server is managing multiple networks.
+		- A relay would sit on a network boundary, participating in both the client's network and the server's network.
+		- The relay retransmits any client requests to the server, and retransmits any server requests back to the client.
+			- The relay makes sure to include information about the client in the frames it sends to the server, so the server knows what kind of client it it interacting with.

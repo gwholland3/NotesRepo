@@ -1,0 +1,1 @@
+- [Ligaments](https://en.wikipedia.org/wiki/Ligament) connect bones to other bones.

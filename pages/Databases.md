@@ -1,0 +1,1 @@
+- If you're dealing with an SQLite 3 database, you can interact with it using the `sqlite3` tool, which comes preinstalled with macOS.
