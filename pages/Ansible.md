@@ -67,3 +67,7 @@
 	  ```
 	  ansible-playbook -i my_inventory_directory/ -kK my_playbook.yaml --check --diff
 	  ```
+	- Manually run a playbook, optionally against a specific subset of nodes:
+	  ```
+	  ansible-playbook -i my_inventory_directory/ -kK my_playbook.yaml --limit <nodes>
+	  ```

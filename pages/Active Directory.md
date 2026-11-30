@@ -3,8 +3,14 @@
 - Some specific functions:
 	- Authentication and authorization: it's a central place to keep identities, credentials, and group memberships, so that every system on the network doesn't have to maintain its own database.
 	- Naming and discovery: other systems can use it to find resources, such as which server provides a service.
+- Official AD documentation appears to live [here](https://learn.microsoft.com/en-us/windows-server/identity/ad-ds/get-started/virtual-dc/active-directory-domain-services-overview).
 - # Architecture
 	- There is a single domain controller that is in charge of AD services.
+- # Groups
+	- One of the core objects represented in AD is a group.
+	- Every group has a `GroupCategory` property that puts it into one of two categories:
+		- `Security`: a "normal" group?
+		- `Distribution`: an email distribution group only.
 - # gMSA
 	- A gMSA (group Managed Service Account) is a type of account in AD that is used for representing services.
 	- With a gMSA account, AD manages the account password (generation and periodic rotation) - no human ever needs to know it.
