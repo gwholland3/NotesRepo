@@ -2,9 +2,46 @@
 - [OpenSSH](https://en.wikipedia.org/wiki/OpenSSH) is one of the most popular implementations of the SSH protocol. It is maintained by the OpenBSD project under a BSD license.
 - # Architecture
 	- To achieve an SSH connection, you need a client and a server.
+	- There is also commonly an SSH "[agent](https://www.man7.org/linux/man-pages/man1/ssh-agent.1.html)", which is a background program on the client machine that holds your decrypted private keys in memory so it can generate cryptographic material with them securely and quickly whenever you need it.
+		- The agent functions by creating a socket file (pointed to by `SSH_AUTH_SOCK`) when it starts up. Then, client programs can communicate with it via that socket.
+		- Clients do not need an SSH agent in order to authenticate, however - it is simply a convenience utility.
 - # Authentication
-	- SSH can use password-based authentication to connect to a remote server as a specific user.
-	- It can also use public-private key pairs.
+	- Most SSH implementations support various types of authentication methods (see [`man ssh`](https://man7.org/linux/man-pages/man1/ssh.1.html#AUTHENTICATION)).
+	- Common methods are:
+		- GSSAPI: can use e.g. a Kerberos ticket to authenticate
+		- Host-based: the server trusts the client's host key. Rarely used.
+		- Public key: generic framework for the client to present a public key as authentication.
+			- Can be based on public-private key pair, certificates, or something else.
+		- Keyboard-interactive: generic framework for a challenge prompt from the server, which the client must answer correctly
+		- Password: send a plain password over an encrypted channel.
+- # Config
+	- ## Client
+		- Also see [`man 5 ssh_config`](https://man7.org/linux/man-pages/man5/ssh_config.5.html).
+	- ## Server
+		- Also see [`man 5 sshd_config`](https://man7.org/linux/man-pages/man5/sshd_config.5.html).
+		- SSH server config is stored in `/etc/ssh/sshd_config` by default.
+		- ### `AllowGroups`
+			- This setting instructs the SSH server to only allow connections for users belonging to the specified groups.
+		- ### `GSSAPIAuthentication`
+			- This setting determines whether the SSH server allows GSSAPI authentication.
+		- ### `PasswordAuthentication`
+		  id:: 6b0cbf7b-f07b-4499-9737-ecf3986374c1
+			- This setting determines whether the SSH server allows password-based authentication.
+		- ### `KbdInteractiveAuthentication`
+			- This setting determines whether the SSH server allows keyboard-interactive authentication.
+		- ### `PubkeyAuthentication`
+			- This setting determines whether the SSH server allows public key authentication.
+		- ### `AuthorizedKeysFile`
+			- This setting specifies the file containing the list of public keys that are allowed to authenticate via public key authentication.
+			- Setting it to `none` disallows static key file checking, but clients can still use the `publickey` authentication method via e.g. certificates.
+			- It is not relevant to any other method of SSH authentication.
+		- ### `TrustedUserCAKeys`
+			- This setting specifies the file containing public keys of certificate authorities that are trusted to sign user certificates for authentication.
+		- ### `KerberosAuthentication`
+			- This setting determines whether a user password will be validated through a [[Kerberos]] KDC.
+			- It is irrelevant if `PasswordAuthentication` is set to `no`.
+- # Debugging
+	- You can run `ssh -G <target>` from a client machine to have the `ssh` client program dump its entire set of resolved configuration for the target machine without actually attempting to connect.
 - # Things To Remember
 	- To disconnect from an SSH session, even one that is hanging, you can enter `~+.`
 		- See here for more info: https://www.man7.org/linux/man-pages/man1/ssh.1.html#ESCAPE_CHARACTERS
