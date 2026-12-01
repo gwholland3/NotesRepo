@@ -1,0 +1,17 @@
+- [Mold](https://en.wikipedia.org/wiki/Mold) sucks.
+- Mold is a *structure* that certain fungi species form.
+- A common mold you may find in your house is called [mycelium](https://en.wikipedia.org/wiki/Mycelium).
+- Mold spores require **food** and **moisture** to grow:
+	- Food can be fabric fibers, glues, dust, skin oils, or normal food.
+		- In the case of fabric, yes the mold is actually eating / breaking down the fabric, so it will degrade over time.
+	- If the food is itself a good absorbent, all the more attractive for mold.
+- And mold spores are always floating around in the air, you can't eliminate them completely.
+	- Even without moisture, a mold spore will stay alive in a dormant state (for years, often), waiting to receive moisture again.
+- Most indoor molds start germinating when **relative** humidity stays about 60-65%, and they grow quickly above 70%.
+	- Because their growth is based on relative humidity, the same amount of moisture in the air at a colder temperature is more likely to lead to mold growth.
+	- For example, stagnant air in a dark closet is likely to be slightly cooler than the rest of a room, making it more susceptible to mold growth.
+- # Removing
+	- To remove mold that is already present, you want to first brush off the visible fuzz, and then apply something to kill the rest.
+	- Mold removal should be done outside if possible, to prevent the disturbed mold spores from getting launched into the air and spreading around inside.
+- # Preventing
+	- TODO

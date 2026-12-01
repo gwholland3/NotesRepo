@@ -1,4 +1,6 @@
-# Taxonomy
+# Growth
+	- Apparently plants have "growing seasons", even normal houseplants...
+- # Taxonomy
 	- There are eight levels/ranks in [taxonomy](https://en.wikipedia.org/wiki/Taxonomic_rank):
 		- Domain
 		- Kingdom
@@ -49,6 +51,8 @@
 		- Purifies air
 	- ## Arabian Sunset
 		- Scientific name: Begonia 'Arabian Sunset'.
+	- ## Philodendron
+		- Wikipedia: https://en.wikipedia.org/wiki/Philodendron
 	- ## Cacti
 		- Cacti like lots of sunlight and don't need much water.
 		- ## [Cinnamon Bunny Ears](https://en.wikipedia.org/wiki/Opuntia_rufida)
