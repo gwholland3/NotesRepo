@@ -1,9 +1,16 @@
-It turns out the "Copy Path" and "Copy Relative Path" keyboard shortcuts, as defined by default, don't work when the editor is focused. You need to first focus the editor on the desired file, then move the focus somewhere else (such as the terminal), and then input the keyboard shortcut.
-
-That's dumb, I'm gonna change that. Also, the keyboard shortcuts themselves are difficult to input, so I'll probably change that too.
-
-Never mind, there's an alternate input for them when the editor is focused: you input Cmd-K first.
-
-### Keyboard Shortcuts I'm Memorizing:
-- Shift-Cmd-\  - move focus to terminal tabs view
-- Cmd-<d-arrow>  - move focus to terminal
+- [Visual Studio Code](https://en.wikipedia.org/wiki/Visual_Studio_Code) (VS Code) is an IDE developed by Microsoft.
+- It turns out the "Copy Path" and "Copy Relative Path" keyboard shortcuts, as defined by default, don't work when the editor is focused. You need to first focus the editor on the desired file, then move the focus somewhere else (such as the terminal), and then input the keyboard shortcut.
+- That's dumb, I'm gonna change that. Also, the keyboard shortcuts themselves are difficult to input, so I'll probably change that too.
+- Never mind, there's an alternate input for them when the editor is focused: you input Cmd-K first.
+- ### Keyboard Shortcuts I'm Memorizing:
+	- `Shift-Cmd-\` - move focus to terminal tabs view
+	- `Cmd-<d-arrow>` - move focus to terminal
+- ### Remote SSH
+	- The Remote SSH extension allows you to use VS Code on a workspace on a remote machine
+	- You run the VS Code app on your client, and a server runs on the remote machine that does the actual work.
+	- #### Extensions
+		- Extensions can either be installed on the client machine or on the server machine.
+- ### UI
+	- The "workbench" refers to pretty much the whole UI, I think
+	- The Activity Bar is what allows you to switch views. It looks like this:
+	  ![Example of the Activity Bar](https://imgs.search.brave.com/eD-koF8OhTe7QTUFdj5bvHct4NwrD1eDmubF86d8jk8/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9jb2Rl/LnZpc3VhbHN0dWRp/by5jb20vYXNzZXRz/L2FwaS91eC1ndWlk/ZWxpbmVzL2V4YW1w/bGVzL2FjdGl2aXR5/LWJhci5wbmc){:height 405, :width 441}
