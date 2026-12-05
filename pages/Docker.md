@@ -22,3 +22,4 @@
 	  ```
 	  docker run --rm <image_name>:<tag> cat /path/to/my_file.txt
 	  ```
+		- `--rm` automatically removes the container when it exits, good for one-off commands.
