@@ -14,6 +14,7 @@
 - [Pathophysiology](https://en.wikipedia.org/wiki/Pathophysiology):
 	- Plantar fasciitis is generally considered non-inflammatory.
 	- Instead, what appears to occur is a structural breakdown of the plantar fascia caused by microtears.
+- In short, there is too much tension along the plantar fascia, I think.
 - ## Treatment
 	- One thing that can help is using a "heel lock knot" on your shoes: [YouTube](https://www.youtube.com/shorts/ZtsBZJaEMpI?vl=en)
 		- This can prevent your heel from sliding up and down in the shoe, which can irritate the heel pad.
