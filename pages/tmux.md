@@ -1,6 +1,12 @@
 # Resources
 	- Documentation home page: https://github.com/tmux/tmux/wiki
 	- Cheatsheet: https://tmuxcheatsheet.com/
+- # Copy To Clipboard
+	- If you are running into issues with copying text to your clipboard, try these settings:
+	  ```
+	  <prefix> :set -g set-clipboard on
+	  <prefix> :set -g allow-passthrough on
+	  ```
 - # Things To Remember
 	- Swap between tmux mouse mode and normal mouse mode:
 	  ```
