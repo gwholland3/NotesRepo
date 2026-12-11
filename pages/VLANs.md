@@ -5,15 +5,16 @@
 - VLANs are supported by some layer 2 network switches, but not all.
 - Another way to think about it is that a VLAN is a broadcast domain.
 - Every port on a VLAN-supporting switch is associated with one or more VLANs.
-- You can categorize switch ports into two groups:
+- You can generally categorize switch ports into two groups:
 	- **Access ports** are connected to a single end device, and they expect to send and receive untagged frames. In other words, that end device sends untagged frames to the switch, and the switch sends untagged frames back to the end device.
 		- Access ports are only associated with a single VLAN. When they receive an untagged frame from their end device, they add that VLAN ID to the frame and forward it. When they receive a frame on that VLAN destined for that end device, they strip the VLAN info and forward the untagged frame to the end device.
-		- In this way, an access port gives its end device **access** to a single VLAN and its other connected devices.
+		- In this way, an access port gives its end device **access** to a single VLAN and its other connected devices, and the device does not have to know anything about VLANs.
 	- **Trunk ports** are usually ports that connect to another network switch, and they expect to send and receive tagged frames.
 		- Trunk ports are associated with multiple VLANs.
-- Port VLAN ID (PVID): which VID an incoming untagged frame should be tagged with. Also called a port's "default VLAN".
-- Essentially, on a VLAN-supporting network switch, each port needs to know:
-	- Which VLANs it belongs to. Incoming frames on different VLANs are dropped, and frames forwarded by the switch do not egress this port if they are not on an allowed VLAN.
-	- Which is its PVID.
-	- Whether the switch should strip VLAN tags from egressing frames (i.e. access vs trunk port).
+- Not every port will fit cleanly into one of those two categories, though. The only things that IEEE 802.1Q specifies for a port on a VLAN-supporting network switch are:
+	- A port VLAN ID (PVID): which VID an incoming untagged frame should be tagged with. Also called a port's "default VLAN".
+	- A member set: a set of VLANs that the port allows to traverse it, in both directions. Frames not matching a VLAN in the member set are ignored.
+	- An untagged set: a subset of the member set whose frames leave the port untagged.
+- Under that specification, an "access port" would be a port where the PVID, member set, and untagged set all point to the same single VLAN ID.
+- And a "trunk port" would be a port where the member set contains the VLANs the port participates in, and the PVID and untagged set are both empty/none.
 - A VLAN table is a data structure that VLAN-supporting network switches use to store VLAN-related information, such as which ports belong to a VLAN.
