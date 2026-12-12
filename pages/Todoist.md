@@ -1,0 +1,2 @@
+- Desktop app keyboard shortcuts:
+	- `Q` - add a new task.
