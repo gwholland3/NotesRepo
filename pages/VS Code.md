@@ -3,8 +3,10 @@
 - That's dumb, I'm gonna change that. Also, the keyboard shortcuts themselves are difficult to input, so I'll probably change that too.
 - Never mind, there's an alternate input for them when the editor is focused: you input Cmd-K first.
 - ### Keyboard Shortcuts I'm Memorizing:
-	- `Shift-Cmd-\` - move focus to terminal tabs view
-	- `Cmd-<d-arrow>` - move focus to terminal
+	- `Shift-Cmd-\` - move focus to terminal tabs view.
+	- `Cmd-<d-arrow>` - move focus to terminal.
+	- (from panel 0): `CTRL-R` - bring up quick-pick menu for switching workspaces.
+		- Use `Cmd+Enter` to open the selected workspace in a new window instead of the current window.
 - ### Remote SSH
 	- The Remote SSH extension allows you to use VS Code on a workspace on a remote machine
 	- You run the VS Code app on your client, and a server runs on the remote machine that does the actual work.
