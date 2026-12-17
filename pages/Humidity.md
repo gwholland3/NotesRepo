@@ -9,11 +9,18 @@
 	- A [hygrometer](https://en.wikipedia.org/wiki/Hygrometer) is an instrument that measures humidity.
 - ## Dehumidifiers
 	- A [dehumidifier](https://en.wikipedia.org/wiki/Dehumidifier) is a device that reduces or maintains the level of humidity in a local air volume.
-	- There are various types of mechanisms that dehumidifiers can use to function:
-		- Thermal condensation: air is drawn across a cold surface, where it condensates and is removed.
-			- These types of dehumidifiers work best in warmer environments, because it's easier to cool the air to its condensation temperature ([dew point](https://en.wikipedia.org/wiki/Dew_point)).
-		- Absorption: a desiccant (moisture-absorbing material) absorbs water from the air, and the water is later removed.
-	- ### Passive
+	- ### Mechanisms
+		- There are various types of mechanisms that dehumidifiers can use to function:
+			- Thermal condensation: air is drawn across a cold surface, where it condensates and is removed.
+				- These types of dehumidifiers work best in warmer environments, because it's easier to cool the air to its condensation temperature ([dew point](https://en.wikipedia.org/wiki/Dew_point)).
+				- Subtypes:
+					- Air conditioner:
+						- An A/C unit will inherently dehumidify air as it chills it, because chilling it will cause condensation of some of the moisture in the air.
+					- Thermoelectric:
+						- Uses a Peltier heat pump to cool a surface.
+						- Because it operates electrically, it is much quieter.
+			- Absorption: a desiccant (moisture-absorbing material) absorbs water from the air, and the water is later removed.
+	- ### Passive Dehumidifiers
 		- Calcium chloride is a salt that passively pulls moisture from the air and absorbs it.
 	- Different dehumidifiers are more or less [efficient](https://en.wikipedia.org/wiki/Moisture_removal_efficiency) at removing moisture from the air, and you can measure the efficiency in multiple ways:
 		- Efficiency as a function of time.
