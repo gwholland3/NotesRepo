@@ -8,6 +8,10 @@ Good sources of books and reviews ([source](https://www.reddit.com/r/books/comme
 - # Good methods for acquiring books
 	- ## E-Books
 		- Library accounts (connect online with Libby)
+		- [Internet Archive](https://archive.org/) (also see [Wikipedia page](https://en.wikipedia.org/wiki/Internet_Archive))
+			- Has the [Open Library](https://openlibrary.org/) project.
+		- [Project Gutenberg](https://www.gutenberg.org/)
+		- [Standard Ebooks](https://standardebooks.org/ebooks)
 		- You can also use Amazon's "Send to Kindle" browser extension (like [this one](https://chromewebstore.google.com/detail/send-to-kindle-for-google/cgdjpilhipecahhcilnafpblkieebhea) for Chrome) to send content from a web page directly to a Kindle.
 	- ## Physical Books:
 		- [https://www.worldofbooks.com/](https://www.worldofbooks.com/)
