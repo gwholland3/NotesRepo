@@ -1,0 +1,25 @@
+- A [heart attack](https://en.wikipedia.org/wiki/Myocardial_infarction), aka myocardial infarction, is when blood flow decreases or stops in a heart artery, which causes tissue death ([infarction](https://en.wikipedia.org/wiki/Infarction)) to the heart muscle.
+- It can be confused with:
+	- [Heart failure](https://en.wikipedia.org/wiki/Heart_failure)
+	- [Heart block](https://en.wikipedia.org/wiki/Heart_block)
+	- [Cardiac arrest](https://en.wikipedia.org/wiki/Cardiac_arrest): when the heart stops pumping blood. This is ultimately what all of the above conditions lead to in the case of death.
+- Risk factors include:
+	- High blood pressure
+	- Smoking
+	- Diabetes
+	- Lack of exercise
+	- Obesity
+	- High blood [cholesterol]([[Cholesterol]])
+	- Poor diet: try to emphasize fruits, legumes, nuts, fish, and unsaturated fats
+	- Excessive alcohol intake
+- There are generally warning signs leading up to a heart attack, such as:
+	- Chest discomfort (pressure, tightness, squeezing, fullness, pain) that lasts more than a few minutes or comes and goes
+	- Discomfort that spreads to one or both arms, the neck, jaw, back, or upper stomach
+	- Shortness of breath
+	- Cold sweat, nausea, lightheadedness, unusual fatigue
+- How to react to symptoms:
+	- Call 911 and let them come to you, don't try to drive to a hospital.
+		- Paramedics can start care en route after they pick you up.
+	- Stop physical activity and rest in a comfortable position.
+	- Chew and swallow 162–325 mg of aspirin, if available.
+	- Start CPR if cardiac arrest starts.

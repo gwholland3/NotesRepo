@@ -1,0 +1,3 @@
+- [Cholesterol](https://en.wikipedia.org/wiki/Cholesterol) is an organic compound that is distributed in body tissues.
+- Cholesterol is synthesized by animal cells.
+- Cholesterol is essential for building+maintaining cell membranes, producing hormones and vitamin D, and enabling fat digestion.
