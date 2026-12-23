@@ -183,6 +183,8 @@ My personal notes on Vim.
 					- :tabedit  - creates a new tab page with a new empty buffer opened
 					- :tabclose  - closes the current tab page
 					- :tabonly  - closes all tab pages except the current one
+			- Options:
+				- `spell` - controls the spell-checker.
 		- Insert mode:
 			- Switch back to Normal mode with either ESC or CTRL-[
 			- CTRL-r<reg>  - access a Vim register
@@ -192,7 +194,13 @@ My personal notes on Vim.
 				- `CTRL-n` - show the autocomplete menu, or move to the next option in the menu.
 				- `CTRL-p` - show the autocomplete menu, or move to the previous option in the menu.
 				- `CTRL-y` - accept the currently-selected option in the menu.
-				- `CTRL-e` - exit autocompletion.
+					- Pressing `Esc` also accepts, and exits insert mode as well.
+				- `CTRL-e` - exit autocompletion without accepting the current selection.
+				- `CTRL-x <something>` - trigger autocomplete using a more specific set of keywords.
+					- `CTRL-x CTRL-l` - trigger linewise autocomplete.
+					- `CTRL-x CTRL-k` - trigger dictionary autocomplete.
+					- `CTRL-x CTRL-f` - trigger relative filename autocomplete.
+					- `CTLR-x CTRL-o` - trigger "omni-completion" (Vim's intellisense).
 		- Visual mode:
 			- o  - jump to the other end of the highlighted text, switching which end is fixed and which end follows your cursor
 			- U  - convert the selected characters to uppercase
