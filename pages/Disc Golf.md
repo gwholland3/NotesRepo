@@ -5,5 +5,5 @@
 	  logseq.order-list-type:: number
 	- Turn: not sure…
 	  logseq.order-list-type:: number
-	- Fade: how hard it hooks left at the end
+	- Fade: how hard it hooks left at the end, 0-5
 	  logseq.order-list-type:: number
