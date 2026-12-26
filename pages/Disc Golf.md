@@ -3,4 +3,7 @@
 	  logseq.order-list-type:: number
 	- Glide: how long it stays airborne, 1-7
 	  logseq.order-list-type:: number
-	- logseq.order-list-type:: number
+	- Turn: not sure…
+	  logseq.order-list-type:: number
+	- Fade:
+	  logseq.order-list-type:: number
