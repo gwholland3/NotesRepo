@@ -1,4 +1,7 @@
-# Proxies
+# Related
+	- [[iptables]]
+	- [[Routing]]
+- # Proxies
 	- A [proxy](https://en.wikipedia.org/wiki/Proxy_server) is a computer that acts as an intermediary between other computers, forwarding requests and responses. It typically acts on the behalf of / represents another computer using it.
 	- A forward proxy (commonly just called a "proxy") is a proxy that act on the behalf of clients. A [reverse proxy](https://en.wikipedia.org/wiki/Reverse_proxy) is a proxy that acts on the behalf of servers
 - # Misc
@@ -23,11 +26,4 @@
 	- Monitor throughput on an interface:
 	  ```
 	  iftop -i <interface> -f '<tcpdump filter>'
-	  ```
-	- Get the route to an IP address:
-	  ```
-	  ip route get <address>
-	  
-	  # For example:
-	  ip route get 8.8.8.8
 	  ```

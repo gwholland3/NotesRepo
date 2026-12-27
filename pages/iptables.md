@@ -1,0 +1,22 @@
+- [`iptables`](https://man7.org/linux/man-pages/man8/iptables.8.html) is a tool for managing packet filtering and NAT in Linux.
+- It uses the Linux kernel's [netfilter](https://en.wikipedia.org/wiki/Netfilter) framework.
+- `nftables` is a newer version of `iptables`. See some documentation:
+	- https://wiki.nftables.org/wiki-nftables/index.php/Main_Page
+	- Quick start: https://wiki.nftables.org/wiki-nftables/index.php/Quick_reference-nftables_in_10_minutes
+	- Configuring chains: https://wiki.nftables.org/wiki-nftables/index.php/Configuring_chains
+- # Netfilter
+	- Each type of packet operation gets its own "table".
+		- For example, a `filter` table decides whether to accept or drop packets, and a `nat` table decides whether/how to rewrite IP addresses.
+	- Each table consists of a set of "chains", which apply to different stages of a packet's journey.
+		- For example, a `PREROUTING` chain applies to a packet immediately after it arrives on an interface, before any routing decisions are made, and a `POSTROUTING` chain applies to a packet just before it is sent out an interface.
+		- Different tables can have their own chains that both correspond to the same hook. For example, both a `filter` table and a `nat` table could define their own `PREROUTING` chain that would be evaluated when a packet arrives.
+	- Each chain consists of an ordered list of "rules", which specify a condition to match on a packet and an action to take if a match occurs.
+	- For a given packet being evaluated by a given chain, the first matching rule is the one applied.
+	- A chain also has a "policy", i.e. what to do with the packet if no rule matches.
+- Under `iptables`, there are five chains:
+	- `PREROUTING`
+	- `INPUT`
+	- `FORWARD`
+	- `OUTPUT`
+	- `POSTROUTING`
+- A forwarded packet will only ever be evaluated against the `PREROUTING`, `FORWARD`, and `POSTROUTING` chains.
