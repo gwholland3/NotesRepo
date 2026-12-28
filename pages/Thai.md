@@ -33,6 +33,8 @@
 		- Is there a tone diacritic present.
 		- Is the syllable live or dead.
 		- Is the vowel duration long or short (rarely needed if you've already identified liveness).
+- ## Pronunciation
+	- When a syllable ends in ก, that consonant usually makes less of a hard 'k' sound and more of a glottal stop.
 - ## Register
 	- Thai uses several [registers](https://en.wikipedia.org/wiki/Register_(sociolinguistics)), or variants of the language for different contexts:
 		- Street/Common Thai
