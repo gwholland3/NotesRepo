@@ -8,6 +8,7 @@ Good sources of books and reviews ([source](https://www.reddit.com/r/books/comme
 - # Good methods for acquiring books
 	- ## E-Books
 		- Library accounts (connect online with Libby)
+			- You can also use your library account through [Hoopla](https://www.hoopladigital.com/), if your library participates.
 		- [Internet Archive](https://archive.org/) (also see [Wikipedia page](https://en.wikipedia.org/wiki/Internet_Archive))
 			- Has the [Open Library](https://openlibrary.org/) project.
 		- [Project Gutenberg](https://www.gutenberg.org/)

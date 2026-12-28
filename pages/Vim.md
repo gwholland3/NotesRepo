@@ -63,6 +63,11 @@ My personal notes on Vim.
 			- `CTRL-]` - jump to definition, using tags.
 				- `g CTRL-]` - same as `CTRL-]`, but shows a menu if there are multiple options instead of picking one to jump to.
 				- `CTRL-t` - jump to the previous spot in the tag stack.
+			- `]s` - jump to the next spelling error.
+			- `[s` - jump to the previous spelling error.
+			- `z=` - suggest corrections for the current word.
+			- `zg` - add the current word to the spell file.
+			- `zw` - remove the current word from the spell file.
 		- Motions:
 			- gt  - go to the next tab page
 			- gT  - go to the previous tab page
@@ -123,9 +128,13 @@ My personal notes on Vim.
 				- :read !<cmd>  - execute <cmd> in the external shell and paste its output into the current buffer (e.g. below the cursor line)
 				- :write !<cmd>  - execute <cmd> with the contents of the current buffer as stdin
 					- For example, `:write !sudo tee % > /dev/null` lets you write with sudo
-				- :set <option> <…>  - sets the specified options for the duration of the current Vim session
-					- Prefix an option with "no" to unset that option
-					- Suffix an option with "?" to output the current value of that option
+				- `:set <option> <…>` - sets the specified options globally for the duration of the current Vim session.
+					- Prefix an option with "no" to unset that option.
+					- Suffix an option with "?" to output the current value of that option.
+					- Suffix a boolean option with "!" to toggle the option.
+					- Suffix an option with "&" to reset it to its default value.
+				- `:setlocal <option> <...>` - sets the specified options for the duration of the current Vim session, but only local to the current buffer or window.
+					- For options that don't support being set locally, they are set globally.
 				- :global/<pattern>/<cmd>  - execute the command <cmd> on every line that matches <pattern>
 					- The default command is `:print`.
 				- :vglobal/<pattern>/<cmd>  - same as :global, but matches the inverse of <pattern>
@@ -150,8 +159,9 @@ My personal notes on Vim.
 				- :Se  - same as :E, but in a new horizontally-split window
 				- :Ve  - same as :E, but in a new vertically-split window
 				- :qall  - Exit Vim, even if there are multiple buffers open
-				- :let <var>=<val>  - assign the variable <var> to the value <val>
-				- :echo <var> - print the value of the variable <var>
+				- `:let <var>=<val>` - assign the variable `<var>` to the value `<val>`.
+				- `:echo <var>` - print the value of the variable `<var>`.
+					- `$MYVIMRC` - the path of the vimrc file.
 				- `:tag <tag>` - same as `CTRL-]`.
 				- `:tjump <tag>` - same as `g CTRL-]`.
 				- `:pop` - same as `CTRL-t`.
@@ -185,6 +195,8 @@ My personal notes on Vim.
 					- :tabonly  - closes all tab pages except the current one
 			- Options:
 				- `spell` - controls the spell-checker.
+				- `spelllang` - sets the spell-checker language for the current buffer, e.g. `en_us`.
+				- `ignorecase` - ignore case in searches.
 		- Insert mode:
 			- Switch back to Normal mode with either ESC or CTRL-[
 			- CTRL-r<reg>  - access a Vim register
@@ -201,6 +213,7 @@ My personal notes on Vim.
 					- `CTRL-x CTRL-k` - trigger dictionary autocomplete.
 					- `CTRL-x CTRL-f` - trigger relative filename autocomplete.
 					- `CTLR-x CTRL-o` - trigger "omni-completion" (Vim's intellisense).
+					- `CTRL-x CTRL-s` - trigger spell-check autocomplete.
 		- Visual mode:
 			- o  - jump to the other end of the highlighted text, switching which end is fixed and which end follows your cursor
 			- U  - convert the selected characters to uppercase
@@ -336,3 +349,4 @@ My personal notes on Vim.
 	- Before Vim, there was `vi`, short for "visual", because it was one of the first text editors to visually display the text that you were editing, instead of just sending your editor commands to be printed out.
 	- vi was also one of the first editors to introduce the concept of "modes".
 	- Vim itself is short for "vi improved", because it builds on `vi`.
+		- A lot of Vim's default behavior can be explained by "because that's how `vi` did it!"
