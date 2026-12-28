@@ -1,0 +1,11 @@
+# Cosmic Crisp
+	- Wikipedia: https://en.wikipedia.org/wiki/Cosmic_Crisp
+	- ## Season
+		- These are harvested in late September to early/mid-October.
+		- For some reason, they are only grown in Washington state for the time being.
+		- They are deliberately held in controlled-atmosphere storage (why?) for some time after harvesting, so you will typically see them at their freshest in your grocery store produce section in late November or early December.
+- # Pink Lady
+	- Wikipedia: https://en.wikipedia.org/wiki/Cripps_Pink
+	- ## Season
+		- These are harvested in mid-to-late October to November.
+		- You will see them appear at their freshest in your grocery store produce section around late October or early November.
