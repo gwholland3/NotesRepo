@@ -1,0 +1,14 @@
+# Convection Ovens
+	- See [Wikipedia](https://en.wikipedia.org/wiki/Convection_oven).
+	- A convection oven uses a fan inside the oven to move the hot air around while the food is cooking.
+	- Without convection, you get a thin blanket of cooler, humid air that clings to food as it cooks.
+	- Convection keeps the air evenly distributed and prevents that blanket from forming, which means heat transfers faster and surface moisture evaporates more quickly.
+	- In theory, the net effect is supposed to be faster, more even cooking (especially on multiple racks).
+		- A non-convection oven will have hot spots (near the heating elements, at the top, etc) that lead to less even cooking of the food.
+	- It also gives you better browning and crispness (browning only kicks in once surface water has evaporated).
+	- When using convection instead of non-convection, people often lower the recipe's temperature by 25°F or start checking about 20% earlier.
+	- Reasons to use convection:
+		- You want a more even cook across the entire volume of the food.
+		- You want crisper edges and/or better browning.
+	- Reasons to use non-convection:
+		- You want something (like a cake) to finish rising before it develops a crisp and sets.
