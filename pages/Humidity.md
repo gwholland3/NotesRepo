@@ -9,19 +9,27 @@
 	- A [hygrometer](https://en.wikipedia.org/wiki/Hygrometer) is an instrument that measures humidity.
 - ## Dehumidifiers
 	- A [dehumidifier](https://en.wikipedia.org/wiki/Dehumidifier) is a device that reduces or maintains the level of humidity in a local air volume.
+	- Most dehumidifiers require a fan to continuously cycle air through the dehumidifier, because still air mixes slowly on its own, and without high-volume air movement the dehumidifier would just keep drying the same small, local pocket of air while the rest of the room stayed damp.
 	- ### Mechanisms
 		- There are various types of mechanisms that dehumidifiers can use to function:
-			- Thermal condensation: air is drawn across a cold surface, where it condensates and is removed.
+			- **Thermal condensation:** air is drawn across a cold surface, where its water condensates and is removed.
 				- These types of dehumidifiers work best in warmer environments, because it's easier to cool the air to its condensation temperature ([dew point](https://en.wikipedia.org/wiki/Dew_point)).
 				- Subtypes:
-					- Air conditioner:
-						- An A/C unit will inherently dehumidify air as it chills it, because chilling it will cause condensation of some of the moisture in the air.
-					- Thermoelectric:
-						- Uses a Peltier heat pump to cool a surface.
+					- **Compressor:**
+						- Uses a [vapor-compression refrigeration](https://en.wikipedia.org/wiki/Vapor-compression_refrigeration) cycle to flow cold refrigerant through metal coils.
+							- The coils get cold, and the removed heat gets transferred to a corresponding set of coils that get hot.
+						- Uses a fan to draw air across the cool coils, where condensation occurs.
+						- The cold air flows across the other, warm coils and gets heated back up before being expelled, now somewhat drier.
+						- A/C units also use compressors and can act as dehumidifiers when chilling air.
+					- **Thermoelectric:**
+						- Uses a [Peltier heat pump](https://en.wikipedia.org/wiki/Thermoelectric_heat_pump) to cool a metal plate.
+							- The plate ends up cold on one side and hot on the other.
+							- Note that this method of cooling is not very power-efficient.
+						- Uses a fan (generally smaller than that of a compressor) to draw air across the cool side of the plate, where condensation occurs.
 						- Because it operates electrically, it is much quieter.
-			- Absorption: a desiccant (moisture-absorbing material) absorbs water from the air, and the water is later removed.
+			- **Absorption:** a [desiccant](https://en.wikipedia.org/wiki/Desiccant) (moisture-absorbing material) absorbs water from the air, and the water is later removed from the desiccant.
 	- ### Passive Dehumidifiers
 		- Calcium chloride is a salt that passively pulls moisture from the air and absorbs it.
 	- Different dehumidifiers are more or less [efficient](https://en.wikipedia.org/wiki/Moisture_removal_efficiency) at removing moisture from the air, and you can measure the efficiency in multiple ways:
-		- Efficiency as a function of time.
-		- Efficiency as a function of input power.
+		- Efficiency as a function of time, e.g. pints of water collected per hour.
+		- Efficiency as a function of input power, e.g. pints of water collected per kW.
