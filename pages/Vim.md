@@ -232,7 +232,7 @@ My personal notes on Vim.
 	- In help files:
 		- CTRL-]  - Search the help files for the word under the cursor
 	- When searching (`/`):
-		- `\c<pattern>`  - search for `<pattern>` with case insensitivity.
+		- `\c<pattern>` - search for `<pattern>` with case insensitivity.
 		- `\C<pattern>` - search for `<pattern>` with case sensitivity.
 		- `\v<pattern>` - search for `<pattern>` with `very magic` regex.
 		- `\V<pattern>` - search for `<pattern>` with `very nomagic` regex.
@@ -243,6 +243,8 @@ My personal notes on Vim.
 		- Search flags (appear after a trailing `/`):
 			- `e` - position the cursor at the end of the match.
 		- `\=` - defines a Vim script expression for the replacement string.
+		- `CTRL-g` - jump to the next match during incremental search.
+			- `CTRL-t` - jump to the previous match.
 	- Options:
 		- `smartcase` - use case insensitivity for search patterns without any uppercase letters, and use case sensitivity for search patterns with uppercase letters.
 - ## Structure of a Vim Session

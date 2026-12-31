@@ -1,6 +1,11 @@
 # Resources
 	- Documentation home page: https://github.com/tmux/tmux/wiki
 	- Cheatsheet: https://tmuxcheatsheet.com/
+- # Structure
+	- Each user on a machine gets its own tmux **server**.
+	- A single tmux server manages a set of **sessions**.
+	- A single session consists of a set of **windows**.
+	- A single window can be split up visually into multiple **panes**.
 - # Copy To Clipboard
 	- If you are running into issues with copying text to your clipboard, try these settings:
 	  ```

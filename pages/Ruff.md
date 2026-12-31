@@ -1,0 +1,1 @@
+- [Ruff](https://docs.astral.sh/ruff/) is a fast Python linter and formatter that is written in Rust.

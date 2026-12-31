@@ -41,6 +41,11 @@
 - # Compilation
 	- Python can be compiled down to bytecode, I think. I need to look more into this...
 		- See my "Checking Syntax" section below.
+- # POD
+	- What is the best way to write Python programs in a [POD](https://en.wikipedia.org/wiki/Passive_data_structure) style?
+	- [Dataclasses](https://docs.python.org/3/library/dataclasses.html) are interesting, especially frozen ones.
+		- `kw_only=True` is good to apply too.
+	- [Slots](https://docs.python.org/3/c-api/slots.html) (see [Wiki](https://wiki.python.org/python/archive/UsingSlots.html)) are also interesting.
 - # Generators
 	- The minute you add a [`yield`](https://docs.python.org/3/reference/expressions.html#yieldexpr) statement to a function's body, calling that function returns a generator object, rather than executing the function body.
 	- There are two main methods for interacting directly with generator objects:
