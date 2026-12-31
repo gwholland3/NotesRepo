@@ -1,0 +1,1 @@
+- [Wormhole](https://wormhole.app/) is a good tool for sharing files with people quickly, conveniently, anonymously, and securely.
