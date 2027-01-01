@@ -1,0 +1,2 @@
+- A [fuse](https://en.wikipedia.org/wiki/Fuse_(electrical)) is a component in an electric circuit that protects the circuit from [overcurrent](https://en.wikipedia.org/wiki/Overcurrent).
+- Generally speaking, if a circuit starts carrying too much current, a fuse (in series in that circuit) will trip and break the circuit to prevent other components in the circuit from being damaged by the overcurrent.

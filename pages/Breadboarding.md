@@ -2,7 +2,12 @@ tags:: hardware
 
 - See [Wikipedia](https://en.wikipedia.org/wiki/Breadboard).
 - Breadboards are just strips of wire with plastic holes on top.
-- Wires can be measured with AWG (American Wire Gauge).
+- Wires can be measured with AWG ([American Wire Gauge](https://en.wikipedia.org/wiki/American_wire_gauge)), which is a measure of their thickness/diameter.
+- Thicker wire:
+	- Can take more current without overheating.
+	- Suffers less voltage drop.
+	- Is more durable and less likely to break when it's manipulated.
+	- Is more expensive.
 - How to strip wires: https://www.youtube.com/watch?v=fDo-KbKRd4A
 - # Terminology
 	- [Jumper wires](https://en.wikipedia.org/wiki/Jump_wire): wires that typically have male pins on either end, for connecting different components on a breadboard together without needing to solder.
