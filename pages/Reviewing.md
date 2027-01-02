@@ -1,0 +1,30 @@
+- Reviewing means taking time to think about something that you normally don't.
+- It's easy to develop a habit or behavior and stick with it forever.
+- However, what if there is a better behavior out there to follow? You'd never know.
+- For example, if I ate a McDonald's hamburger for every meal, that wouldn't be very healthy for me.
+	- And if I never took the time to sit back and evaluate whether there are better food options, I might just continue with those hamburgers forever and suffer the health consequences later.
+- In order to review something, you need to know your values:
+	- If my top value for eating food is that it tastes good, and I love the taste of hamburgers, maybe I shouldn't change things after all.
+	- If my top value for eating food is that it is cheap, maybe hamburgers are also still a decent option.
+	- If my top value for eating food is that it is balanced and nutritious, well maybe then there are better  alternatives to consider.
+- How often should you review? In theory you could spend 20 minutes every day reviewing whether you're content with the food you ate the previous day, and if you want to change anything for the current day.
+- There's a balance to be found among the following factors:
+	- How often do you review something?
+	- Each time you perform a review, how much time do you spend?
+- My initial thoughts are the following:
+	- The less frequently you review something, the more time you should spend on each review. Conversely, the more frequently you review something, the less time you should spend on each review.
+		- For example, if you do a weekly review of a project you're working on, 30 minutes max sounds reasonable. But if you also do an annual review of all the projects you're working on and which ones are priorities, that should maybe take an hour or two.
+	- If you can identify the upside ceiling of a specific review, you should size the review frequency/duration accordingly.
+		- For example, suppose I can already type at 200 words per minute and I want to periodically review how I can further improve. I am probably already close to the physical limit of how fast a human can type on a standard keyboard, so spending 5 hours each week reviewing how I can improve does not seem worth it. Maybe 5 minutes a week would be more appropriate.
+- # Structure of a Review
+	- If it's your first time reviewing something, you should review its absolute qualities, i.e. "how are things right now."
+	- If you've already done a review before, subsequent reviews should focus on relative qualities, i.e. "how have things changed."
+	- In this way, you are always focused on improving from where you currently are, not whether where you currently are is good enough.
+	- Celebrate improvements, criticize regressions. Don't pat yourself on the back for continuing to do something good that you've already been doing; that should be considered an established habit, a baseline.
+- # How Other People Review
+	- Peter Drucker [recommends](https://hbr.org/2005/01/managing-oneself) reviewing key decisions later on to see whether the outcome was what you predicted.
+	- Tim Ferriss [recommends](https://tim.blog/2025/03/07/step-3-finding-big-rocks-the-past-year-review/) reviewing your calendar every year and identifying which activities / time blocks to do more of and which to cut out.
+	- Bill Gates spent a [whole week](https://resources.rework.com/libraries/productivity/think-week) in isolation twice annually, reading and thinking.
+	- Ray Dalio [advocates](https://www.principles.com/) that mistakes are signals/feedback that should be reviewed so you can learn from them.
+	- Warren Buffett wrote an [annual shareholder letter](https://www.berkshirehathaway.com/letters/letters.html) for Berkshire Hathaway where he openly reviewed and discussed mistakes made.
+	- Benjamin Franklin [reviewed](https://4score.org/historical-documents/plan-attaining-moral-perfection-autobiography-benjamin-franklin) his actions each day against the virtues he sought to attain.

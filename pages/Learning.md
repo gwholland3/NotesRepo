@@ -1,2 +1,6 @@
 - See some of my notes from [[Anki]].
 - Specifically, [this documentation](https://docs.ankiweb.net/background.html) from Anki explains some key learning concepts.
+- ## Ramblings
+	- You only learn when you get feedback.
+	- For example, if you were playing a videogame with a blindfold over your head, no audio, no controller vibrations, etc, you'd never know how you were doing.
+	- If you make a prediction, you should later review whether you were correct, to give you feedback and allow you to learn.
